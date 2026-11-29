@@ -76,9 +76,14 @@ Semester-Zero/
 └── other CSV data files
 ```
 
-*The structure above is illustrative. Actual filenames depend on the project implementation.*
 
 ## Getting Started
+
+###TO WORK THE PROJECT
+- Student Id's go from BU2026001 to BU2026025
+- Teacher Id's go from TCH001 to TCH005
+- Admin's login Id is ADMIN001
+- The password is common for all and is 'Semester@123'
 
 ### Prerequisites
 - Python 3 installed on your system.
@@ -101,10 +106,10 @@ cd Semester-Zero
 3. Run the Python program:
 
 ```bash
-python semester_zero.py
+python semester_zero_v2.py
 ```
 
-*Replace the Python filename with the actual filename used in the repository.*
+
 
 ## Data Storage
 
