@@ -116,12 +116,10 @@ These files maintain the records required by the application and should remain a
 
 | Name | Role |
 |---|---|
-| Member 1 | Development |
-| Member 2 | Development |
-| Member 3 | Testing |
-| Member 4 | Documentation |
+| Drishti | Development |
+| Anmol | Testing |
+| Vidhanika | Documentation |
 
-*Update the names and roles according to the actual project team.*
 
 ## Future Scope
 
