@@ -1,0 +1,6 @@
+﻿student_id,student_name,subject_code,subject_name,classes_attended,classes_conducted,attendance_percentage,status
+BU2026001,Aarav Sharma,CSAE100,Python Programming,19,21,90.48,SAFE
+BU2026001,Aarav Sharma,CSAE101,Digital Design,18,21,85.71,SAFE
+BU2026001,Aarav Sharma,MATH102,Calculus,19,20,95.00,SAFE
+BU2026001,Aarav Sharma,CSAE103,Computer Fundamentals,16,20,80.00,SAFE
+BU2026001,Aarav Sharma,HUM101,Communication Skills,20,20,100.00,SAFE

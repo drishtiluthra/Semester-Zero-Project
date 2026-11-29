@@ -1,0 +1,6 @@
+﻿student_id,student_name,subject_code,subject_name,classes_attended,classes_conducted,attendance_percentage,status
+BU2026007,Reyansh Malhotra,CSAE100,Python Programming,16,22,72.73,CRITICAL
+BU2026007,Reyansh Malhotra,CSAE101,Digital Design,16,22,72.73,CRITICAL
+BU2026007,Reyansh Malhotra,MATH102,Calculus,14,20,70.00,CRITICAL
+BU2026007,Reyansh Malhotra,CSAE103,Computer Fundamentals,17,20,85.00,SAFE
+BU2026007,Reyansh Malhotra,HUM101,Communication Skills,15,20,75.00,WARNING

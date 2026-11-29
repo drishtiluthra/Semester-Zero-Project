@@ -1,0 +1,6 @@
+﻿subject_code,subject_name,teacher_id,sections,semester
+CSAE100,Python Programming,TCH001,CSE-A;CSE-B;CSE-C,1
+CSAE101,Digital Design,TCH004,CSE-A;CSE-B;CSE-C,1
+MATH102,Calculus,TCH003,CSE-A;CSE-B;CSE-C,1
+CSAE103,Computer Fundamentals,TCH002,CSE-A;CSE-B;CSE-C,1
+HUM101,Communication Skills,TCH005,CSE-A;CSE-B;CSE-C,1

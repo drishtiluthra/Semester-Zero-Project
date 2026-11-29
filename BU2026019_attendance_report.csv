@@ -1,0 +1,6 @@
+﻿student_id,student_name,subject_code,subject_name,classes_attended,classes_conducted,attendance_percentage,status
+BU2026019,Yuvan Arora,CSAE100,Python Programming,14,21,66.67,CRITICAL
+BU2026019,Yuvan Arora,CSAE101,Digital Design,16,21,76.19,WARNING
+BU2026019,Yuvan Arora,MATH102,Calculus,13,20,65.00,CRITICAL
+BU2026019,Yuvan Arora,CSAE103,Computer Fundamentals,12,20,60.00,CRITICAL
+BU2026019,Yuvan Arora,HUM101,Communication Skills,16,20,80.00,SAFE
