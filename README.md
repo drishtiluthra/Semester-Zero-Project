@@ -35,7 +35,7 @@ python semester_zero.py
 ```
 
 ## Team
-Developed as part of the Semester Zero academic project.
+Drishti luthra, Vidhanika Rana, Anmol Ajeet Singh
 
 ## License
 This project is intended for academic purposes.
